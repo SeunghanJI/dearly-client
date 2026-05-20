@@ -1,0 +1,33 @@
+:root {
+  --control-height-sm: 32px;
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --font-size-button: 0.9rem;
+
+  --size-card-preview: 15rem;
+
+  --shadow-card: 0 10px 20px rgba(0, 0, 0, 0.19), 0 6px 6px rgba(0, 0, 0, 0.23);
+  --shadow-surface-raised:
+    0 1px 3px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.24);
+  --shadow-dropdown: 0 2px 6px rgba(0, 0, 0, 0.1);
+  --shadow-floating-bar:
+    0 -4px 3px rgba(0, 0, 0, 0.12), 0 4px 3px rgba(0, 0, 0, 0.24);
+  --shadow-tooltip:
+    0 0.625rem 1.25rem rgba(0, 0, 0, 0.19),
+    0 0.375rem 0.375rem rgba(0, 0, 0, 0.23);
+
+  --z-dropdown: 1;
+  --z-floating-action: 5;
+  --z-backdrop: 10;
+  --z-header: 10;
+  --z-overlay-menu: 20;
+  --z-modal: 100;
+  --z-tooltip: 200;
+  --z-loading: 1000;
+
+  --transition-duration-base: 250ms;
+  --toggle-transition-duration: 500ms;
+  --loading-spinner-duration: 800ms;
+
+  --translate-hover-lift: 1rem;
+}
